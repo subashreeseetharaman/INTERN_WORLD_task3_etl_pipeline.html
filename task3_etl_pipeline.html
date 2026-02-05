@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ETL Data Pipeline</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f1f4f9;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        h2 {
+            text-align: center;
+            color: #555;
+            margin-top: -10px;
+        }
+        .pipeline {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 40px;
+        }
+        .step {
+            background: white;
+            width: 28%;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .step h3 {
+            margin-bottom: 10px;
+            color: #34495e;
+        }
+        .extract { border-top: 6px solid #3498db; }
+        .transform { border-top: 6px solid #f1c40f; }
+        .load { border-top: 6px solid #2ecc71; }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            padding: 8px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+        th {
+            background: #ecf0f1;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🔄 End-to-End Data Pipeline (ETL)</h1>
+<h2>   Subashree Solutions.Pvt. Ltd.</h2>
+
+<div class="pipeline">
+
+    <!-- EXTRACT -->
+    <div class="step extract">
+        <h3>Extract</h3>
+        <p>Raw sales data collected from CSV / API</p>
+        <table>
+            <tr><th>ID</th><th>Product</th><th>Price</th></tr>
+            <tr><td>1</td><td>Laptop</td><td>50000</td></tr>
+            <tr><td>2</td><td>Mobile</td><td></td></tr>
+            <tr><td>3</td><td>Tablet</td><td>30000</td></tr>
+        </table>
+    </div>
+
+    <!-- TRANSFORM -->
+    <div class="step transform">
+        <h3>Transform</h3>
+        <p>Cleaned & standardized data</p>
+        <table>
+            <tr><th>ID</th><th>Product</th><th>Price</th></tr>
+            <tr><td>1</td><td>Laptop</td><td>50000</td></tr>
+            <tr><td>2</td><td>Mobile</td><td>20000</td></tr>
+            <tr><td>3</td><td>Tablet</td><td>30000</td></tr>
+        </table>
+    </div>
+
+    <!-- LOAD -->
+    <div class="step load">
+        <h3>Load</h3>
+        <p>Final data stored in database</p>
+        <table>
+            <tr><th>Product</th><th>Price (₹)</th></tr>
+            <tr><td>Laptop</td><td>50000</td></tr>
+            <tr><td>Mobile</td><td>20000</td></tr>
+            <tr><td>Tablet</td><td>30000</td></tr>
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>
